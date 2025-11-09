@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Trash - Bersihkan Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <img src="35514505_green_set_of_recycled_signs (1).jpg" alt="Logo E-Trash">
+        E-Trash
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#testimoni">Testimoni</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- HERO -->
+    <section id="home" class="hero fade-up">
+      <div class="hero-image">
+        <img src="20221228143413.png" alt="Layanan E-Trash">
+      </div>
+      <div class="hero-content">
+        <h1>E-Trash</h1>
+        <p>Membersihkan Indonesia sekaligus mendapatkan untung!</p>
+        <a class="btn" href="#tentang">Bersihkan Sekarang!</a>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="fade-up">
+      <h1>Tentang</h1>
+      <div class="cards">
+        <article class="card fade-up">
+          <img src="02102023-bi-ptb-01-pelabuhan-2.jpg" alt="Gambar perusahaan">
+          <h3>Tentang Perusahaan</h3>
+          <p>Perusahaan kami berdiri sejak tahun 2025 di Jakarta Pusat, dengan visi misi membersihkan Indonesia sekaligus mensejahterakan rakyat.</p>
+        </article>
+
+        <article class="card fade-up">
+          <img src="20221228143413.png" alt="Gambar layanan">
+          <h3>Layanan & Misi</h3>
+          <p>Kami menyediakan layanan pengumpulan sampah yang mudah, aman, dan memastikan sampah dikelola dengan baik untuk memberi nilai ekonomi bagi komunitas lokal.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section id="testimoni" class="fade-up">
+      <h1>Testimoni</h1>
+      <div class="testi-cards">
+        <div class="card testi-card fade-up">
+          <img src="siti.jpg" alt="Foto Siti Nurhayati">
+          <div>
+            <div class="meta"><b>Siti Nurhayati</b></div>
+            <div class="quote">"Saya sangat puas menggunakan E-Trash — proses cepat, ramah, dan lingkungan kami kini lebih bersih!"</div>
+          </div>
+        </div>
+
+        <div class="card testi-card fade-up">
+          <img src="agus.jpg" alt="Foto Agus Prasetyo">
+          <div>
+            <div class="meta"><b>Agus Prasetyo</b></div>
+            <div class="quote">"Kontribusi E-Trash besar bagi kebersihan lingkungan. Saya juga mendapat penghasilan tambahan!"</div>
+          </div>
+        </div>
+
+        <div class="card testi-card fade-up">
+          <img src="rina.jpg" alt="Foto Rina Wijaya">
+          <div>
+            <div class="meta"><b>Rina Wijaya</b></div>
+            <div class="quote">"Layanan profesional dan bermanfaat. Saya senang ikut menjaga kebersihan kota!"</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fade-up">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="35514505_green_set_of_recycled_signs (1).jpg" alt="Logo E-Trash">
+      </div>
+      <div class="footer-contact">
+        <p>No HP: 0855-1777-6666</p>
+        <p>Email: etrash@gmail.id</p>
+        <p>Alamat: Jakarta Pusat</p>
+        <p class="copy">© E-Trash 2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOMBOL BACK TO TOP -->
+  <button id="backToTop" title="Kembali ke atas">
+    <img src="35514505_green_set_of_recycled_signs (1).jpg" alt="Kembali ke atas">
+  </button>
+
+  <script>
+    const fadeElems = document.querySelectorAll('.fade-up');
+    function checkFade() {
+      const trigger = window.innerHeight * 0.85;
+      fadeElems.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < trigger) el.classList.add('show');
+      });
+    }
+
+    const btn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      checkFade();
+      btn.style.display = window.scrollY > 300 ? 'block' : 'none';
+    });
+
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    window.addEventListener('load', checkFade);
+  </script>
+</body>
+</html>
